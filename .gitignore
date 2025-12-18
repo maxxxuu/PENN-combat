@@ -3,6 +3,21 @@ __pycache__/
 *.py[cod]
 *$py.class
 
+# Images
+*.pdf
+*.jpg
+*.png
+*/plots/
+
+# Data
+*.csv
+
+# Model
+*.pt
+
+# MacOS
+*.DS_Store
+
 # C extensions
 *.so
 
@@ -169,3 +184,6 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+
+.idea/
+recordings/
